@@ -1,5 +1,12 @@
 [
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jardin",
+    "section": "",
+    "text": "Jardin\nType to search, or pick a recent page.\n\n\n\n\n\nSetup guide — Termux, git, publishing\nIceland 2026 — itinerary draft\nSurvey regression — outlier handling"
+  },
+  {
     "objectID": "docs/howto/setup-guide.html",
     "href": "docs/howto/setup-guide.html",
     "title": "Personal setup from scratch — forge, jardin, publishing",
@@ -130,19 +137,5 @@
       "How-to",
       "Personal setup from scratch — forge, jardin, publishing"
     ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Jardin",
-    "section": "",
-    "text": "title: “Jardin” page-layout: full css: home.css —"
-  },
-  {
-    "objectID": "index.html#index.qmd",
-    "href": "index.html#index.qmd",
-    "title": "Jardin",
-    "section": "",
-    "text": "title: “Jardin” page-layout: full css: home.css —"
   }
 ]
