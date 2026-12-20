@@ -1,19 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Jardin",
-    "section": "",
-    "text": "Private notes and documents."
-  },
-  {
-    "objectID": "index.html#sections",
-    "href": "index.html#sections",
-    "title": "Jardin",
-    "section": "Sections",
-    "text": "Sections\n\nSetup guide"
-  },
-  {
     "objectID": "docs/howto/setup-guide.html",
     "href": "docs/howto/setup-guide.html",
     "title": "Personal setup from scratch — forge, jardin, publishing",
@@ -144,5 +130,19 @@
       "How-to",
       "Personal setup from scratch — forge, jardin, publishing"
     ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jardin",
+    "section": "",
+    "text": "title: “Jardin” page-layout: full css: home.css —"
+  },
+  {
+    "objectID": "index.html#index.qmd",
+    "href": "index.html#index.qmd",
+    "title": "Jardin",
+    "section": "",
+    "text": "title: “Jardin” page-layout: full css: home.css —"
   }
 ]
