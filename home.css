@@ -21,8 +21,10 @@
 }
 .home-filter::placeholder { color: var(--bs-secondary-color); }
 
-.home-plist ul { list-style: none; padding-left: 0; }
-.home-plist li {
+/* the auto-generated listing takes over the old plist role */
+.home-index .quarto-listing-item {
   padding: .55rem 0;
   border-bottom: 1px solid var(--bs-border-color);
 }
+.home-index .quarto-listing-item .listing-title { font-weight: 600; }
+.home-index .quarto-listing-item .listing-description { display: none; }
